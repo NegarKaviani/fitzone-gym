@@ -1,5 +1,42 @@
-# Vue 3 + Vite
+# 💪 Gym Programs Website
 
-This template should help get you started developing with Vue 3 in Vite. The template uses Vue 3 `<script setup>` SFCs, check out the [script setup docs](https://v3.vuejs.org/api/sfc-script-setup.html#sfc-script-setup) to learn more.
+A modern fitness website built with **Vue.js** that allows users to explore different gym programs and register online.
 
-Learn more about IDE Support for Vue in the [Vue Docs Scaling up Guide](https://vuejs.org/guide/scaling-up/tooling.html#ide-support).
+---
+
+## ✨ Features
+
+* Browse gym and fitness programs
+* User registration system
+* Responsive modern UI
+* Fast and smooth user experience
+* Reusable Vue components
+
+---
+
+## 🛠️ Tech Stack
+
+* Vue.js
+* JavaScript
+* CSS
+
+---
+
+## 🚀 Run Locally
+
+```bash
+npm install
+npm run dev
+```
+
+---
+
+## 📁 Project Structure
+
+```bash
+src/
+├── assets/
+├── components/
+└── data/
+```
+
